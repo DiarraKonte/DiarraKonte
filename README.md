@@ -20,7 +20,7 @@ I like understanding how things work internally, not just making them work.
 
 ---
 
-## 🔥 Main Project
+## Main Project
 
 ### OtakuGo
 Anime recommendation mobile application built with **Flutter**.
@@ -48,11 +48,14 @@ This project helped me deepen my understanding of:
 **Backend**
 - Node.js
 - REST APIs
+- FastApi
+- Python
 
 **DevOps & Tools**
 - Docker
 - Git / GitHub
 - CI/CD basics
+- Gitlab
 
 ---
 
